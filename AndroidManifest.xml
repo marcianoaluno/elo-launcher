@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="br.com.marciano.elolauncher" android:versionCode="52" android:versionName="2.4-elo">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="br.com.marciano.elolauncher" android:versionCode="53" android:versionName="2.5-elo">
     <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
     <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
     <uses-permission android:name="android.permission.SET_WALLPAPER"/>
@@ -22,7 +22,7 @@
             <data android:scheme="package"/>
         </intent>
     </queries>
-    <application android:label="Elo Launcher" android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher_round" android:theme="@android:style/Theme.Material.NoActionBar" android:supportsRtl="true" android:allowBackup="true">
+    <application android:label="Elo Launcher" android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher_round" android:theme="@android:style/Theme.Material.NoActionBar" android:supportsRtl="true" android:allowBackup="true" android:hardwareAccelerated="true">
         <activity android:name="marciano.launcher.HomeActivity" android:label="Elo Launcher" android:icon="@mipmap/ic_launcher" android:exported="true" android:launchMode="singleTask" android:clearTaskOnLaunch="true" android:stateNotNeeded="true" android:taskAffinity="" android:excludeFromRecents="true">
             <intent-filter android:priority="1">
                 <action android:name="android.intent.action.MAIN"/>
