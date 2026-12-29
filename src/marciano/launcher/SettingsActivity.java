@@ -21,7 +21,7 @@ public class SettingsActivity extends Activity {
         root.addView(Ui.title(this,"Todos os aplicativos mostra tudo que está instalado, de A a Z, direto, um embaixo do outro.",20f));
         root.addView(Ui.title(this,"Para remover um aplicativo dos favoritos, ver as informações dele, limpar dados ou desinstalar, toque e segure no aplicativo, na tela inicial ou em Todos os aplicativos, e escolha a opção.",20f));
         root.addView(Ui.title(this,"Sobre",24f));
-        root.addView(Ui.title(this,"Elo Launcher, versão 2.4. Por Marciano dos Santos. Tela inicial simples e acessível, feita para leitor de tela, com botões e letras grandes.",20f));
+        root.addView(Ui.title(this,"Elo Launcher, versão 2.5. Por Marciano dos Santos. Tela inicial simples e acessível, feita para leitor de tela, com botões e letras grandes.",20f));
         ScrollView sv=new ScrollView(this); sv.addView(root); setContentView(sv);
     }
 }
