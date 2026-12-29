@@ -19,7 +19,7 @@ public final class Ui {
     }
     public static Button button(Activity a,String text,View.OnClickListener l){
         Button b=new Button(a); b.setText(text); b.setTextSize(22f); b.setAllCaps(false);
-        b.setMinHeight(dp(a,64)); b.setContentDescription(text); b.setOnClickListener(l);
+        b.setMinHeight(dp(a,64)); b.setStateListAnimator(null); b.setElevation(0f); b.setContentDescription(text); b.setOnClickListener(l);
         LinearLayout.LayoutParams lp=new LinearLayout.LayoutParams(-1,-2);
         lp.setMargins(0,dp(a,6),0,dp(a,6)); b.setLayoutParams(lp); return b;
     }
